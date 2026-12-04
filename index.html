@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#142b73">
+<meta name="description" content="Sahabat Konselor Sebaya SPENSARIC - layanan informasi, konseling sebaya, Guru BK, dan janji tatap muka SMP Negeri 1 Lubuk Linggau.">
+<title>Sahabat Konselor Sebaya | SPENSARIC</title>
+<style>
+:root{--navy:#142b73;--blue:#2449a5;--sky:#eaf3ff;--red:#ef3450;--gold:#f5bd3c;--ink:#17233d;--muted:#64718a;--white:#fff;--line:#e6ebf4;--green:#16845b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#f7f9fd;line-height:1.6}
+a{color:inherit;text-decoration:none}.container{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:76px}
+.brand{display:flex;align-items:center;gap:11px;min-width:220px}.brand img{width:48px;height:48px;object-fit:contain}.brand strong{display:block;color:var(--navy);font-size:14px;line-height:1.2}.brand small{display:block;color:var(--muted);font-size:11px}
+nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}nav a{font-size:13px;font-weight:700;color:#3d4961}nav a:hover{color:var(--red)}
+.btn{border:0;border-radius:999px;padding:12px 18px;background:var(--red);color:white;font-weight:800;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:14px;box-shadow:0 8px 20px #ef34502b}.btn.blue{background:var(--navy);box-shadow:0 8px 20px #142b7325}.btn.light{background:white;color:var(--navy);box-shadow:none;border:1px solid var(--line)}.btn:hover{transform:translateY(-1px)}
+.hero{background:radial-gradient(circle at 85% 15%,#4566c8 0,transparent 30%),linear-gradient(130deg,#10245f,#2449a5 68%,#3d5bb4);color:white;padding:72px 0 66px;overflow:hidden;position:relative}
+.hero:after{content:"";position:absolute;width:360px;height:360px;border:1px solid #ffffff25;border-radius:50%;right:-100px;bottom:-190px;box-shadow:0 0 0 35px #ffffff0c,0 0 0 75px #ffffff08}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:34px;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;background:#ffffff1c;border:1px solid #ffffff35;border-radius:99px;padding:7px 13px;font-size:12px;font-weight:800;letter-spacing:.08em}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.05;margin:18px 0 16px;letter-spacing:-.04em}h1 span{color:#ffdc7a}.hero p{color:#e5ebff;max-width:640px;font-size:17px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}.hero-art{display:flex;align-items:center;justify-content:center;gap:12px}.hero-art img{width:min(42%,170px);height:auto;filter:drop-shadow(0 15px 20px #07143e55)}.hero-note{margin-top:24px;font-size:12px;color:#dbe4ff}
+.quick{margin-top:-28px;position:relative;z-index:3}.quick-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.quick-card{background:white;border:1px solid var(--line);border-radius:17px;padding:18px;box-shadow:0 12px 28px #172b5510}.quick-card b{display:block;color:var(--navy);font-size:14px}.quick-card span{font-size:12px;color:var(--muted)}
+section{padding:68px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 32px}.kicker{color:var(--red);font-size:12px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}.section-head h2{font-size:clamp(26px,4vw,36px);color:var(--navy);line-height:1.15;margin:8px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 10px 25px #1b32600a}.icon{width:44px;height:44px;border-radius:14px;background:var(--sky);display:grid;place-items:center;font-size:22px;margin-bottom:13px}.card h3{margin:0 0 8px;color:var(--navy);font-size:18px}.card p,.card li{font-size:14px;color:var(--muted)}.card ul{padding-left:18px;margin-bottom:0}
+.about{background:white}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}.about-panel{background:#f3f6ff;border-radius:22px;padding:28px}.about-panel h3{color:var(--navy);margin-top:0}.about-panel p{color:var(--muted);font-size:14px}.pill{display:inline-block;background:#e7edff;color:var(--navy);border-radius:99px;padding:5px 10px;font-size:11px;font-weight:800;margin:3px}
+.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.topic{background:white;border:1px solid var(--line);border-radius:15px;padding:17px;display:flex;gap:12px;align-items:flex-start}.topic .emoji{font-size:23px}.topic b{display:block;color:var(--navy);font-size:14px}.topic small{color:var(--muted);font-size:12px}
+.team-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.person{background:white;border:1px solid var(--line);border-radius:17px;padding:20px;text-align:center}.avatar{width:62px;height:62px;border-radius:50%;margin:0 auto 12px;background:linear-gradient(135deg,#dce8ff,#fff0d2);display:grid;place-items:center;font-size:27px}.person b{color:var(--navy)}.person p{font-size:13px;color:var(--muted);margin:5px 0 0}
+.contact{background:linear-gradient(135deg,#142b73,#2449a5);color:white}.contact .section-head h2{color:white}.contact .section-head p{color:#dce5ff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}.contact-box{background:white;color:var(--ink);border-radius:20px;padding:24px}.contact-box h3{margin:0 0 8px;color:var(--navy)}label{display:block;font-size:13px;font-weight:800;margin:13px 0 6px}input,select,textarea{width:100%;padding:12px 13px;border:1px solid #dce3ef;border-radius:11px;font:inherit;font-size:14px;background:#fff;color:var(--ink)}textarea{min-height:95px;resize:vertical}.hint{font-size:12px;color:var(--muted)}.contact-info{display:grid;gap:12px}.info-item{border:1px solid #ffffff35;border-radius:15px;padding:18px;background:#ffffff10}.info-item b{display:block}.info-item span{font-size:13px;color:#e0e8ff}
+footer{background:#0c1945;color:#d9e2ff;padding:28px 0;font-size:12px}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center;flex-wrap:wrap}.footer-brand{display:flex;align-items:center;gap:10px}.footer-brand img{width:38px;height:38px;object-fit:contain}
+.chat-fab{position:fixed;right:20px;bottom:20px;z-index:30;border:0;border-radius:99px;padding:14px 18px;background:var(--green);color:white;font-weight:900;box-shadow:0 10px 30px #0003;cursor:pointer}.chat-panel{position:fixed;right:20px;bottom:82px;width:min(350px,calc(100vw - 32px));background:white;border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 55px #09163835;z-index:31;overflow:hidden;display:none}.chat-panel.open{display:block}.chat-head{background:var(--navy);color:white;padding:15px 17px}.chat-head b{display:block}.chat-head small{color:#dce5ff}.chat-body{padding:16px}.bubble{background:#eef3ff;border-radius:13px;padding:12px;font-size:13px;color:#34415d;margin-bottom:12px}.chat-body select{margin-bottom:10px}.chat-body textarea{min-height:75px}.chat-body .btn{width:100%;margin-top:10px}
+.notice{font-size:12px;color:#68748a;background:#f5f7fb;border-radius:12px;padding:12px;margin-top:12px}
+@media(max-width:800px){nav{display:none}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:54px 0}.hero-art{justify-content:flex-start}.quick-grid{grid-template-columns:repeat(2,1fr)}.cards,.topics,.team-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.cards,.topics,.team-grid{grid-template-columns:1fr}.quick-card{padding:14px}.brand{min-width:0}.brand img{width:42px;height:42px}.hero-art img{width:115px}.hero-art{justify-content:center}}
+</style>
+</head>
+<body>
+<header>
+ <div class="container nav">
+  <a class="brand" href="#beranda">
+   <img src="assets/logo-sekolah.png" alt="Logo SMP Negeri 1 Lubuk Linggau">
+   <span><strong>SPENSARIC</strong><small>SMP Negeri 1 Lubuk Linggau</small></span>
+  </a>
+  <nav aria-label="Navigasi utama">
+   <a href="#beranda">Beranda</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang BK & PIK-R</a><a href="#topik">Topik Konseling</a><a href="#tim">Tim Pendamping</a><a href="#janji">Buat Janji</a>
+  </nav>
+  <a class="btn blue" href="#janji">Konsultasi</a>
+ </div>
+</header>
+
+<main>
+<section class="hero" id="beranda">
+ <div class="container hero-grid">
+  <div>
+   <span class="eyebrow">RUANG AMAN • TEMAN BERTUMBUH • TANPA MENGHAKIMI</span>
+   <h1>Sahabat <span>Konselor</span><br>Sebaya</h1>
+   <p>Tempat berbagi cerita, mencari informasi, dan mendapatkan pendampingan. Kamu tidak harus menghadapi semuanya sendirian. Kami siap mendengarkan dengan ramah dan menjaga privasimu.</p>
+   <div class="hero-actions"><a class="btn" href="#layanan">Jelajahi Layanan <span>→</span></a><a class="btn light" href="#janji">Buat Janji Tatap Muka</a></div>
+   <div class="hero-note">Karya anak PIK-R SPENSARIC • SMP Negeri 1 Lubuk Linggau</div>
+  </div>
+  <div class="hero-art">
+   <img src="assets/logo-spensaric.png" alt="Logo SPENSARIC">
+   <img src="assets/logo-sekolah.png" alt="Logo sekolah">
+  </div>
+ </div>
+</section>
+
+<div class="container quick">
+ <div class="quick-grid">
+  <a class="quick-card" href="#layanan"><b>💬 Konseling Online</b><span>Mulai percakapan dengan pendamping</span></a>
+  <a class="quick-card" href="#topik"><b>📚 Info Remaja</b><span>Kenali topik dan informasi penting</span></a>
+  <a class="quick-card" href="#tim"><b>🤝 Tim Pendamping</b><span>Kenali peran pendamping layanan</span></a>
+  <a class="quick-card" href="#janji"><b>🗓️ Janji Tatap Muka</b><span>Atur waktu bertemu di sekolah</span></a>
+ </div>
+</div>
+
+<section id="layanan">
+ <div class="container">
+  <div class="section-head"><span class="kicker">Kami siap mendengarkan</span><h2>Layanan Sahabat Konselor Sebaya</h2><p>Pilih layanan yang paling nyaman. Untuk kondisi yang membutuhkan penanganan khusus, Guru BK akan membantu mengarahkan langkah berikutnya.</p></div>
+  <div class="cards">
+   <article class="card"><div class="icon">💬</div><h3>Live Chat / Curhat Online</h3><p>Sampaikan cerita atau pertanyaan melalui ruang chat. Pilih konselor sebaya atau Guru BK untuk melanjutkan percakapan melalui WhatsApp.</p><a class="btn blue" href="#" onclick="openChat();return false">Mulai Chat</a></article>
+   <article class="card"><div class="icon">📱</div><h3>WhatsApp Pengurus PIK-R</h3><p>Terhubung langsung dengan pengurus PIK-R untuk bertanya, berbagi informasi, dan meminta pendampingan awal.</p><a class="btn blue" href="#" onclick="goWhatsApp('pik');return false">Hubungi PIK-R</a></article>
+   <article class="card"><div class="icon">🧑‍🏫</div><h3>Konsultasi Guru BK</h3><p>Untuk persoalan yang membutuhkan pendampingan profesional sekolah, kamu dapat menghubungi Guru BK secara langsung.</p><a class="btn blue" href="#" onclick="goWhatsApp('bk');return false">Hubungi Guru BK</a></article>
+  </div>
+  <p class="notice">Catatan: Tombol chat pada versi gratis ini meneruskan pesan ke WhatsApp pendamping yang dipilih. Chat langsung dua arah di dalam website memerlukan layanan live-chat/backend tambahan dan pengaturan akun pengelola.</p>
+ </div>
+</section>
+
+<section class="about" id="tentang">
+ <div class="container">
+  <div class="section-head"><span class="kicker">Kenali layanan sekolah</span><h2>Apa Itu BK dan PIK-R?</h2><p>Dua layanan yang saling mendukung agar peserta didik tumbuh sehat, percaya diri, dan bertanggung jawab.</p></div>
+  <div class="about-grid">
+   <div class="about-panel"><span class="pill">BIMBINGAN DAN KONSELING</span><h3>Bimbingan Konseling (BK)</h3><p>Bimbingan dan Konseling adalah layanan bantuan dari Guru BK/Konselor kepada peserta didik agar mampu memahami diri, mengembangkan potensi, mengambil keputusan, serta menghadapi persoalan pribadi, sosial, belajar, dan karier.</p><p><b>Di sekolah, layanan BK membantu:</b></p><ul><li>Mengenali potensi dan kebutuhan diri.</li><li>Mengembangkan keterampilan sosial dan belajar.</li><li>Mendapatkan pendampingan saat menghadapi masalah.</li><li>Merencanakan pilihan pendidikan dan masa depan.</li></ul></div>
+   <div class="about-panel"><span class="pill">PUSAT INFORMASI DAN KONSELING REMAJA</span><h3>PIK-R</h3><p>PIK-R (Pusat Informasi dan Konseling Remaja) merupakan wadah kegiatan remaja untuk memperoleh informasi, edukasi, dan konseling sebaya mengenai kehidupan remaja serta perencanaan masa depan.</p><p><b>Peran PIK-R SPENSARIC:</b></p><ul><li>Menyediakan informasi positif dan edukatif bagi remaja.</li><li>Mengembangkan kepedulian dan keterampilan komunikasi.</li><li>Menjadi teman sebaya yang mau mendengarkan.</li><li>Menghubungkan teman yang membutuhkan bantuan kepada Guru BK atau pihak yang tepat.</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<section id="topik">
+ <div class="container">
+  <div class="section-head"><span class="kicker">Informasi dan edukasi</span><h2>Topik Konseling Remaja</h2><p>Kamu dapat mencari informasi atau meminta pendampingan seputar topik berikut.</p></div>
+  <div class="topics">
+   <div class="topic"><span class="emoji">💗</span><div><b>Mengenal Diri & Percaya Diri</b><small>Potensi diri, penerimaan diri, dan keberanian mencoba.</small></div></div>
+   <div class="topic"><span class="emoji">🫶</span><div><b>Pertemanan & Pergaulan Sehat</b><small>Batasan diri, komunikasi, konflik, dan memilih lingkungan positif.</small></div></div>
+   <div class="topic"><span class="emoji">📖</span><div><b>Motivasi & Kesulitan Belajar</b><small>Manajemen waktu, fokus, kebiasaan belajar, dan semangat sekolah.</small></div></div>
+   <div class="topic"><span class="emoji">🌱</span><div><b>Kesehatan Remaja</b><small>Pubertas, kebersihan diri, kesehatan reproduksi, dan pola hidup sehat.</small></div></div>
+   <div class="topic"><span class="emoji">🧠</span><div><b>Emosi & Pengelolaan Stres</b><small>Mengenali perasaan, menenangkan diri, dan mencari bantuan.</small></div></div>
+   <div class="topic"><span class="emoji">🛡️</span><div><b>Perundungan & Keamanan Digital</b><small>Bullying, cyberbullying, privasi, dan penggunaan media sosial bijak.</small></div></div>
+   <div class="topic"><span class="emoji">🚭</span><div><b>Menolak NAPZA & Perilaku Berisiko</b><small>Ketegasan diri, pengaruh teman sebaya, dan pilihan sehat.</small></div></div>
+   <div class="topic"><span class="emoji">🎯</span><div><b>Perencanaan Masa Depan</b><small>Minat, bakat, cita-cita, dan pilihan pendidikan.</small></div></div>
+   <div class="topic"><span class="emoji">🏠</span><div><b>Hubungan Keluarga</b><small>Komunikasi dengan orang tua dan membangun saling pengertian.</small></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="about" id="tim">
+ <div class="container">
+  <div class="section-head"><span class="kicker">Tidak berjalan sendirian</span><h2>Tim Pendamping</h2><p>Layanan didukung oleh unsur sekolah dan teman sebaya. Nama pengurus dapat diperbarui oleh pengelola website.</p></div>
+  <div class="team-grid">
+   <div class="person"><div class="avatar">🧑‍🎓</div><b>Pengurus PIK-R SPENSARIC</b><p>Menerima cerita awal, berbagi informasi, dan mendampingi teman sebaya sesuai kapasitasnya.</p></div>
+   <div class="person"><div class="avatar">🧑‍🏫</div><b>Guru BK</b><p>Memberikan layanan bimbingan dan konseling serta tindak lanjut sesuai kebutuhan peserta didik.</p></div>
+   <div class="person"><div class="avatar">🤝</div><b>Pendamping Sekolah</b><p>Mendukung koordinasi layanan dan membantu menghubungkan peserta didik dengan pihak yang tepat.</p></div>
+  </div>
+  <p class="notice">Untuk menjaga keamanan peserta didik, konselor sebaya bukan pengganti Guru BK. Cerita yang menunjukkan risiko keselamatan atau membutuhkan penanganan khusus perlu segera diteruskan kepada Guru BK/orang dewasa tepercaya sesuai prosedur sekolah.</p>
+ </div>
+</section>
+
+<section class="contact" id="janji">
+ <div class="container">
+  <div class="section-head"><span class="kicker">Kami ada untukmu</span><h2>Hubungi Pendamping & Buat Janji</h2><p>Isi formulir untuk menyiapkan pesan WhatsApp. Jadwal pertemuan akan dikonfirmasi oleh pihak sekolah.</p></div>
+  <div class="contact-grid">
+   <div class="contact-box">
+    <h3>Buat Janji Tatap Muka di Sekolah</h3>
+    <p class="hint">Isi data seperlunya. Hindari menuliskan detail masalah yang sangat pribadi pada perangkat bersama.</p>
+    <form id="appointmentForm">
+     <label for="student">Nama panggilan</label><input id="student" required maxlength="40" placeholder="Nama panggilan kamu">
+     <label for="class">Kelas</label><input id="class" required maxlength="20" placeholder="Contoh: VIII A">
+     <label for="purpose">Ingin bertemu dengan</label><select id="purpose"><option value="Guru BK">Guru BK</option><option value="Pengurus PIK-R">Pengurus PIK-R</option></select>
+     <label for="date">Tanggal yang diharapkan</label><input id="date" type="date" required>
+     <label for="time">Waktu yang diharapkan</label><select id="time"><option>Pada jam istirahat</option><option>Setelah kegiatan belajar</option><option>Menyesuaikan jadwal sekolah</option></select>
+     <label for="note">Catatan singkat (opsional)</label><textarea id="note" maxlength="250" placeholder="Contoh: ingin konsultasi secara pribadi."></textarea>
+     <button class="btn blue" type="submit">Kirim Permintaan via WhatsApp</button>
+    </form>
+   </div>
+   <div class="contact-info">
+    <div class="info-item"><b>📍 Lokasi layanan</b><span>SMP Negeri 1 Lubuk Linggau. Pertemuan dilakukan di lingkungan sekolah setelah jadwal disepakati.</span></div>
+    <div class="info-item"><b>💬 Pengurus PIK-R SPENSARIC</b><span>Gunakan tombol WhatsApp untuk menghubungi pengurus PIK-R.</span><br><br><button class="btn light" onclick="goWhatsApp('pik')">WhatsApp PIK-R</button></div>
+    <div class="info-item"><b>🧑‍🏫 Guru BK</b><span>Untuk konsultasi lanjutan, pendampingan pribadi, atau hal yang membutuhkan perhatian Guru BK.</span><br><br><button class="btn light" onclick="goWhatsApp('bk')">WhatsApp Guru BK</button></div>
+    <div class="info-item"><b>🔒 Privasi dan rasa aman</b><span>Ceritakan hanya hal yang kamu rasa nyaman untuk dibagikan. Jangan mengirim kata sandi, alamat rumah lengkap, atau informasi sensitif melalui ruang publik.</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="container footer-row">
+  <div class="footer-brand"><img src="assets/logo-spensaric.png" alt=""><div><b>Sahabat Konselor Sebaya SPENSARIC</b><br><span>Karya anak PIK-R • SMP Negeri 1 Lubuk Linggau</span></div></div>
+  <div>© <span id="year"></span> SPENSARIC. Tumbuh bersama, saling mendukung.</div>
+ </div>
+</footer>
+
+<button class="chat-fab" onclick="toggleChat()">💬 Chat Sahabat</button>
+<div class="chat-panel" id="chatPanel" role="dialog" aria-label="Chat Sahabat">
+ <div class="chat-head"><b>Halo, Sahabat! 👋</b><small>Pilih pendamping untuk memulai percakapan.</small></div>
+ <div class="chat-body">
+  <div class="bubble">Hai! Terima kasih sudah menghubungi Sahabat Konselor Sebaya. Kamu ingin terhubung dengan siapa?</div>
+  <select id="chatRecipient"><option value="pik">Konselor Sebaya / Pengurus PIK-R</option><option value="bk">Guru BK</option></select>
+  <textarea id="chatMessage" maxlength="500" placeholder="Tulis pesan singkatmu di sini..."></textarea>
+  <button class="btn" onclick="sendChat()">Lanjutkan ke WhatsApp</button>
+  <div class="hint" style="margin-top:9px">Pesan akan diteruskan ke WhatsApp pendamping yang dipilih.</div>
+ </div>
+</div>
+
+<script>
+// PENGATURAN PENGELOLA: ganti nomor di bawah dengan nomor WhatsApp aktif.
+// Gunakan format internasional tanpa tanda +, spasi, atau angka 0 di depan.
+// Contoh Indonesia: 62812xxxxxxxx
+const WHATSAPP_PIK = "6283189417816";
+const WHATSAPP_BK  = ""; // SEGERA HADIR - nomor Guru BK belum tersedia
+
+function numberFor(role){return role==="bk"?WHATSAPP_BK:WHATSAPP_PIK}
+function goWhatsApp(role,message){
+ const number=numberFor(role);
+ if(role==="bk" && !number){
+  alert("WhatsApp Guru BK: SEGERA HADIR. Silakan gunakan layanan tatap muka melalui sekolah atau hubungi pengurus PIK-R untuk bantuan awal.");
+  return;
+ }
+ if(!number || number.startsWith("GANTI_")){
+  alert("Nomor WhatsApp belum diatur oleh pengelola website.");
+  return;
+ }
+ const text=message||"Halo, saya ingin menghubungi layanan Sahabat Konselor Sebaya SPENSARIC.";
+ window.open("https://wa.me/"+number+"?text="+encodeURIComponent(text),"_blank","noopener");
+}
+function toggleChat(){document.getElementById("chatPanel").classList.toggle("open")}
+function openChat(){document.getElementById("chatPanel").classList.add("open");document.getElementById("chatMessage").focus()}
+function sendChat(){
+ const role=document.getElementById("chatRecipient").value;
+ const msg=document.getElementById("chatMessage").value.trim();
+ if(!msg){alert("Silakan tulis pesan singkat terlebih dahulu.");return}
+ goWhatsApp(role,msg);
+}
+document.getElementById("appointmentForm").addEventListener("submit",function(e){
+ e.preventDefault();
+ const name=document.getElementById("student").value.trim();
+ const kelas=document.getElementById("class").value.trim();
+ const purpose=document.getElementById("purpose").value;
+ const date=document.getElementById("date").value;
+ const time=document.getElementById("time").value;
+ const note=document.getElementById("note").value.trim();
+ if(!date){alert("Silakan pilih tanggal yang diharapkan.");return}
+ const msg="Assalamu'alaikum. Saya ingin mengajukan janji tatap muka di SMP Negeri 1 Lubuk Linggau.%0A"+
+ "Nama panggilan: "+name+"%0A"+"Kelas: "+kelas+"%0A"+"Ingin bertemu: "+purpose+"%0A"+
+ "Tanggal yang diharapkan: "+date+"%0A"+"Waktu: "+time+"%0A"+"Catatan: "+(note||"-")+
+ "%0A Mohon informasi konfirmasi jadwal. Terima kasih.";
+ goWhatsApp(purpose==="Guru BK"?"bk":"pik",decodeURIComponent(msg));
+});
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("date").min=new Date().toISOString().split("T")[0];
+</script>
+</body>
+</html>
